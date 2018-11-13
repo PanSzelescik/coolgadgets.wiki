@@ -1,0 +1,1 @@
+Wiki is available in a game! Please install [Patchouli](https://minecraft.curseforge.com/projects/patchouli).
